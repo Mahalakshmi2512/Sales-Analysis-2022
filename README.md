@@ -117,7 +117,7 @@ The findings highlight opportunities to optimise marketing strategies, strengthe
 | File | Description |
 |---|---|
 | `Vrinda Store Data Analysis.xlsx` | Excel workbook containing the sales analysis and interactive dashboard |
-| `images/dashboard.png` | Dashboard screenshot |
+| `Charts/dashboard.png` | Dashboard screenshot |
 
 ## 🚀 How to Explore the Project
 
